@@ -85,31 +85,15 @@ The official website currently has no English version and is available in Tradit
 
 ---
 
-## 語言版本 / Language Versions
+## 語言版本與翻譯聲明 / Language Versions & Translation Notice
 
 本協議的**正式 Canonical Text 為繁體中文版本**。
 
 The **Traditional Chinese edition is the authoritative Canonical Text of this protocol.**
 
-英文版本由繁體中文正式文本翻譯而成，供不使用繁體中文的讀者閱讀及理解本協議。
+英文版本由繁體中文正式文本翻譯而成，供不使用繁體中文的讀者閱讀及理解，可能存在翻譯誤差或語義細微差異。如兩個版本之間存在任何不一致，**一律以繁體中文 Canonical Text 為準**。
 
-The English edition is translated from the Traditional Chinese canonical text for readers who do not use Traditional Chinese.
-
-如繁體中文版本與英文版本之間存在任何翻譯誤差、語義差異或解讀上的不一致，**一律以繁體中文 Canonical Text 為準。**
-
-In case of any translation error, difference in nuance, or inconsistency between the two versions, **the Traditional Chinese Canonical Text shall take precedence.**
-
----
-
-## 翻譯聲明 / Translation Notice
-
-英文版本由繁體中文正式文本翻譯而成，可能存在翻譯誤差或語義細微差異。
-
-The English edition is translated from the Traditional Chinese canonical text and may contain inaccuracies or differences in nuance.
-
-如兩個版本存在任何不一致，應以繁體中文版本為準。
-
-In case of any discrepancy between the two versions, the Traditional Chinese version shall be regarded as the authoritative reference.
+The English edition is translated from the Traditional Chinese canonical text for non-Traditional Chinese readers and may contain minor translation inaccuracies or differences in nuance. In case of any discrepancy between the two versions, **the Traditional Chinese Canonical Text shall take precedence.**
 
 ---
 
@@ -117,8 +101,12 @@ In case of any discrepancy between the two versions, the Traditional Chinese ver
 
 本協議可公開閱讀、引用及進行非商業性討論。
 
+This protocol may be publicly read, cited, and discussed for non-commercial purposes.
+
 任何商業使用、商業改編、商業發布、商業整合，或將本協議作為商業項目的核心內容，均須事先聯絡作者並取得書面授權。
 
 Commercial use, commercial adaptation, commercial publication, commercial integration, or incorporation of this protocol into a commercial project requires prior contact with the author and written authorization.
+
+聯絡與商業授權 / Contact & Commercial Licensing: `bd@tokisaki.ch`
 
 **Publication:** 2026-09-04
