@@ -2,7 +2,7 @@
 
 # 《雙核創世協議》The Dual-Core Genesis Protocol
 
-`v1.0` · `2026-09-04`
+`dual-core-genesis-protocol` · `v1.0` · `2026-09-04`
 
 如果 [《歸零》（Zero-State）](https://github.com/tokisaki-ch/Zero-State) 是把一切清空、只留時空因果的起點，這份檔案記錄的，是時間線的另一端。
 

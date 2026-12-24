@@ -2,7 +2,7 @@ English | [繁體中文](./README.zh-Hant.md)
 
 # The Dual-Core Genesis Protocol (`《雙核創世協議》`)
 
-`v1.0` · `2026-09-04`
+`dual-core-genesis-protocol` · `v1.0` · `2026-09-04`
 
 If [Zero-State (`《歸零》`)](https://github.com/tokisaki-ch/Zero-State) strips everything back to Time, Space, and Causality at the beginning, this file sits at the other end of the timeline.
 
