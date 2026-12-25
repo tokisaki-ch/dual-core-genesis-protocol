@@ -22,5 +22,5 @@
 本協議開放公開閱讀、引用與非商業討論；商業使用、改編或整合請事先聯絡授權。
 
 - [tokisaki.ch](https://tokisaki.ch)
-- Copyright 2026 TOKISAKI (`https://github.com/tokisaki-ch/dual-core-genesis-protocol`)
-- Commercial licensing & collaboration: `bd@tokisaki.ch`
+- © 2026 TOKISAKI（`https://github.com/tokisaki-ch/dual-core-genesis-protocol`）
+- 商業授權與合作聯絡：`bd@tokisaki.ch`
